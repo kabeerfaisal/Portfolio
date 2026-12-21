@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-border-subtle: var(--border-color);
+  --color-text-main: var(--text-primary);
+  --color-text-muted: var(--text-secondary);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'Fira Code', 'JetBrains Mono', monospace;
+}
+
+/* :root {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --border-color: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --accent: #059669;
+  --accent-hover: #047857;
+} */
+
+:root {
+  /* Light Mode: Crisp Paper */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f4f5;
+  --border-color: #e4e4e7;
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --accent: #18181b;       /* Pure Charcoal */
+  --accent-hover: #27272a;
+}
+
+/* .dark {
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #121212;
+  --border-color: #262626;
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --accent: #10b981;
+  --accent-hover: #059669;
+} */
+
+.dark {
+  /* Dark Mode: Graphite */
+  --bg-primary: #09090b;
+  --bg-secondary: #141417;
+  --border-color: #27272a;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --accent: #f4f4f5;       /* Crisp Off-White */
+  --accent-hover: #d4d4d8;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: var(--font-sans);
+}
